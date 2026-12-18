@@ -15,6 +15,60 @@ def password_length(): #Function to ask the user for the password length
                 break # Generate password later
         except ValueError: #Handling typos
             print("This is not a valid integer. Try again.")
-        
-        
-password_length()
+
+def fictitious_credentials():
+    credentials = {
+        "id_usuario": "1", 
+        "nome": "ronaldo",
+        "email": "ronaldo@gmail.com",
+        "perfil_acesso": "administrador",
+        "token_acesso": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.ficticio",
+        "ativa": True,
+        "permissoes": ["Leitura", "escrita", "exclusao"]    
+        }
+
+    print(f"Identificador do usuario: {credentials["id_usuario"]}")
+
+def credentials():
+     users = [
+         {
+
+         "id_usuario": 1, 
+         "nome": "ronaldo",
+         "email": "ronaldo@gmail.com",
+         "perfil_acesso": "administrador",
+         "token_acesso": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.ficticio",
+         "ativo": True,
+         "permissoes": ["Leitura", "escrita", "exclusao"],    
+         },
+         {
+
+         "id_usuario": 2, 
+         "nome": "roberta",
+         "email": "roberta@gmail.com",
+         "perfil_acesso": "auxiliar",
+         "token_acesso": "eyJhsssdwldfsdfkiJIIsInR5cCI6IkpXVCJ9.ficticio",
+         "ativo": True,
+         "permissoes": ["Leitura", "escrita"],
+         },
+         {
+
+         "id_usuario": 3, 
+         "nome": "lucas",
+         "email": "lucas@gmail.com",
+         "perfil_acesso": "contador",
+         "token_acesso": "eyJhiruoqpeksclfnfdoIsInR5cCI6IkpXVCJ9.ficticio",
+         "ativo": True,
+         "permissoes": ["Leitura", "escrita"],    
+         }
+
+    ] 
+
+     for u in users:
+       perms = ", ".join(u['permissoes'])
+       print(f"ID:  {u['id_usuario']} | Nome: {u['nome']} | Perfil: {u['perfil_acesso']} | Ativo {u['ativo']} | Permissoes {perms}")
+
+
+
+
+credentials()
